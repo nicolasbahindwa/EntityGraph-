@@ -1,0 +1,16 @@
+anthropic>=0.40.0
+pypdf>=4.0.0
+pdfplumber>=0.11.0
+pymupdf>=1.24.0
+pytesseract>=0.3.13
+Pillow>=10.0.0
+requests>=2.31.0
+
+# Graph processing (inspired by graphify)
+networkx>=3.0
+python-louvain>=0.16
+# Note: graspologic doesn't support Python 3.13 yet
+# Using python-louvain (Louvain algorithm) instead of Leiden
+
+# HTML template generation
+jinja2>=3.1.0

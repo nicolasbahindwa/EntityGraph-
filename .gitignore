@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# DocuBase specific
+raw/*
+!raw/.gitkeep
+wiki/*
+!wiki/.gitkeep
+assets/images/*
+assets/graphs/*
+assets/tables/*
+assets/figures/*
+!assets/images/.gitkeep
+!assets/graphs/.gitkeep
+!assets/tables/.gitkeep
+!assets/figures/.gitkeep
+graph/graph.json
+graph/index.html
+graph/cache/*
+!graph/cache/.gitkeep
+outputs/*
+!outputs/.gitkeep
+cache/*
+!cache/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables (if you create .env files)
+.env
+.env.local
+
+# OS
+Thumbs.db
+desktop.ini
